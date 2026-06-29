@@ -1,0 +1,22 @@
+canonical_identifier: bkk:krp/KR3eu032/T/v1
+canonical_location: https://kanripo.org/bkk/KR3eu032/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫宗金鑑·婦科心法要訣
+  identifiers:
+    krp: KR3eu032
+  tags:
+    kr-categories: KR3eu
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eu032.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3eu032_001-T.yaml, hash: 'sha256:c1bf9a256f70a1a4804d6be1853c779f376de03ba44da3e47abe48e045a0b242'}
+table_of_contents: []
+hash: sha256:9df82d9bfae071b9750dba098dc67604157829460fd5e728e03465de26e9519e
