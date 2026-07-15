@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eu032/v1
 canonical_location: https://kanripo.org/bkk/KR3eu032/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 醫宗金鑑·婦科心法要訣
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3eu032_001.yaml
     hash: sha256:c1bf9a256f70a1a4804d6be1853c779f376de03ba44da3e47abe48e045a0b242
 table_of_contents: []
-hash: sha256:c548e4ed793d0dd476db6a00a7fd8851764bf640b0a78d6522c5eda53b7d3931
+hash: sha256:88649af4e2c119842487a46ad7b6f5090d3ff4d8d031ff41034d592edf83e49c
